@@ -1,8 +1,8 @@
 {
  "meta": {
   "name": "Lushin Training Library Index",
-  "updated": "2026-10-31",
-  "sessions": 472,
+  "updated": "2026-12-08",
+  "sessions": 474,
   "library_page": "https://claude.ai/artifact/P4MBc2rrKHQ5DCERNXb1nX",
   "slide_outlines": "slides.js in the same artifact: window.SLIDES = {types:[...], decks:{ID:[[slide#, typeIndex, text],...]}}",
   "mac_root": "/Users/danfaber/Documents/Training/Beautiful AI Decks 2026/"
@@ -14412,6 +14412,88 @@
     "**Group meetings**, modules, or **coaching cadence** left undefined"
    ],
    "thumbnail": "thumbs v2/SP-25.jpg"
+  },
+  {
+   "id": "SP-26",
+   "title": "Simple vs Complex",
+   "category": "Sales (Private)",
+   "program": "",
+   "type": "Technique",
+   "created_by": "Brian Kavicky",
+   "family": "sales",
+   "key_problem": "Buyers commoditize you from two directions. Some oversimplify what you do (\"anybody can do this, you guys are all the same\"). Others get overwhelmed by it (\"there's so much to think about, I'm just going to keep doing what I'm doing\"). Either way the conversation ends up on price or stalls.",
+   "light_bulb": "The sales conversation is a highway with a simple curb and a complex curb, and hitting either one makes you a commodity. When the buyer oversimplifies, add complexity. When the buyer is overwhelmed, simplify it so they can think better. Keep correcting until the conversation is in the middle, where they can't commoditize you.",
+   "scenario": "A big account says everybody in your space is the same and asks for a price, or a buyer says there's too much to think about and stays with what they already have.",
+   "key_rules": [
+    "None found in deck."
+   ],
+   "sharepoint_deck_name": "",
+   "slide_count": 13,
+   "links": {},
+   "card_bullets": [
+    "Buyers say **you're all the same**",
+    "Overwhelmed buyers **keep doing what they're doing**",
+    "Conversation lands on **price** or **stalls**"
+   ],
+   "key_problem_bullets": [
+    "Buyers **commoditize** you from two directions",
+    "Oversimplify: **anybody can do this**, you're all the same",
+    "Overwhelmed: **so much to think about**, I'll keep doing what I'm doing",
+    "Either way it ends up on **price** or **stalls**"
+   ],
+   "light_bulb_bullets": [
+    "The conversation is a **highway** with a simple curb and a complex curb",
+    "Hit **either curb** and you're a commodity",
+    "Buyer oversimplifies: **add complexity**",
+    "Buyer is overwhelmed: **simplify it** so they can think better",
+    "Keep correcting until you're **in the middle**"
+   ],
+   "scenario_bullets": [
+    "A big account says **everybody is the same** and asks for a price",
+    "Or a buyer says there's **too much to think about** and stays with what they have"
+   ],
+   "thumbnail": "thumbs/SP-26.jpg"
+  },
+  {
+   "id": "SP-27",
+   "title": "The Conceptual Sale",
+   "category": "Sales (Private)",
+   "program": "",
+   "type": "Technique",
+   "created_by": "Brian Kavicky",
+   "family": "sales",
+   "key_problem": "Salespeople present the solution and the price too early and are still qualifying late in the process. Objections show up at the proposal, after all the work of presenting is done, and deals are lost because the buyer was told everything up front.",
+   "light_bulb": "Separate qualifying from fulfilling. Everybody starts disqualified and has to earn the right to be sold. Pain, budget and decision plus a paradigm shift lead to the conceptual sale, where the buyer says \"I'm in\" before knowing the solution or the cost. Only then do you fulfill. Qualify earlier and fulfill later.",
+   "scenario": "The price objection shows up at the proposal, and a rep says a buyer can't commit without knowing exactly what they're buying.",
+   "key_rules": [
+    "None found in deck."
+   ],
+   "sharepoint_deck_name": "",
+   "slide_count": 15,
+   "links": {},
+   "card_bullets": [
+    "Presenting **too early**",
+    "Qualifying **too late**",
+    "Objections show up **at the proposal**"
+   ],
+   "key_problem_bullets": [
+    "Solution and price presented **too early**",
+    "Still **qualifying** late in the process",
+    "Objections show up **at the proposal**, after the work of presenting",
+    "Deals lost by telling them **everything up front**"
+   ],
+   "light_bulb_bullets": [
+    "Everybody starts **disqualified** and earns the right to be sold",
+    "**Pain, budget, decision** plus a **paradigm shift**",
+    "The **conceptual sale**: the buyer says **I'm in** before knowing the solution or the cost",
+    "Then **fulfill**: no ring until you know it's a yes",
+    "**Qualify earlier**, **fulfill later**"
+   ],
+   "scenario_bullets": [
+    "The **price objection** shows up at the proposal",
+    "A rep says the buyer can't commit without knowing **what they're buying**"
+   ],
+   "thumbnail": "thumbs/SP-27.jpg"
   },
   {
    "id": "S-Q1A-MGR-1",
