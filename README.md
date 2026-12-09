@@ -1,6 +1,6 @@
 # Lushin Training Library
 
-Every Lushin training session in one place: 472 sessions across 11 categories, each with its key problem, light bulb, scenario, key rules, slide outline, and links to the materials.
+Every Lushin training session in one place: 474 sessions across 11 categories, each with its key problem, light bulb, scenario, key rules, slide outline, and links to the materials.
 
 ## What's in the repo
 
