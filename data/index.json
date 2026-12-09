@@ -1,7 +1,7 @@
 {
  "meta": {
   "name": "Lushin Training Library Index",
-  "updated": "2026-12-08",
+  "updated": "2026-12-09",
   "sessions": 474,
   "library_page": "https://claude.ai/artifact/P4MBc2rrKHQ5DCERNXb1nX",
   "slide_outlines": "slides.js in the same artifact: window.SLIDES = {types:[...], decks:{ID:[[slide#, typeIndex, text],...]}}",
@@ -14415,7 +14415,7 @@
   },
   {
    "id": "SP-26",
-   "title": "Simple vs Complex",
+   "title": "How Buyers Commoditize You",
    "category": "Sales (Private)",
    "program": "",
    "type": "Technique",
@@ -14429,7 +14429,10 @@
    ],
    "sharepoint_deck_name": "",
    "slide_count": 13,
-   "links": {},
+   "links": {
+    "google_slides": "https://docs.google.com/presentation/d/1sUI7Ybky4t_MUBmX3nXFbYvsF4XSzuLqs9jvlGFTLrw/edit",
+    "drive_folder": "https://drive.google.com/drive/folders/1a2Dppj36a0CDIyFHt9hmfC0z86YQk1Qa"
+   },
    "card_bullets": [
     "Buyers say **you're all the same**",
     "Overwhelmed buyers **keep doing what they're doing**",
@@ -14470,7 +14473,10 @@
    ],
    "sharepoint_deck_name": "",
    "slide_count": 15,
-   "links": {},
+   "links": {
+    "google_slides": "https://docs.google.com/presentation/d/1_vMmK3o2uGw9oxVtJklT0c4bVlNHKI8rFhu15nf_my8/edit",
+    "drive_folder": "https://drive.google.com/drive/folders/1a2Dppj36a0CDIyFHt9hmfC0z86YQk1Qa"
+   },
    "card_bullets": [
     "Presenting **too early**",
     "Qualifying **too late**",
