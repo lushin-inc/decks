@@ -16,7 +16,7 @@ Every Lushin training session in one place: 474 sessions across 11 categories, e
 ## Home buttons
 
 - Sales: Mastery, Sprint (Sales), Sales (Private), Negotiations
-- Leadership: Leadership, Sprint (Leadership), Leadership (Private)
+- Leadership: Leadership, Manager Essentials, Sprint (Leadership), Leadership (Private)
 - Essentials, Bootcamp & Special Sessions: Essentials, Bootcamp, Special Sessions
 - Sort: Unknown
 
@@ -25,7 +25,7 @@ To move a category or rename a button, edit `SECTIONS` at the top of the script 
 ## Filters on each page
 
 - Sales: Mastery, Sprint, Private, Negotiations
-- Leadership: Leadership, Sprint, Private
+- Leadership: Leadership, Essentials, Sprint, Private
 - Essentials, Bootcamp & Special Sessions: Essentials, Special, Bootcamps
 - Sort: Sales topics, Leadership topics
 - Every page also has a type filter (Behavior, Attitude, Technique) and a search box.

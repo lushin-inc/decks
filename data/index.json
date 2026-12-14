@@ -1,7 +1,7 @@
 {
  "meta": {
   "name": "Lushin Training Library Index",
-  "updated": "2026-12-09",
+  "updated": "2026-12-14",
   "sessions": 474,
   "library_page": "https://claude.ai/artifact/P4MBc2rrKHQ5DCERNXb1nX",
   "slide_outlines": "slides.js in the same artifact: window.SLIDES = {types:[...], decks:{ID:[[slide#, typeIndex, text],...]}}",
@@ -671,7 +671,7 @@
   {
    "id": "ES-13",
    "title": "Why Have a System",
-   "category": "Essentials",
+   "category": "Manager Essentials",
    "program": "Managers",
    "type": "Technique",
    "created_by": "Amanda Bennett",
@@ -719,7 +719,7 @@
   {
    "id": "ES-14",
    "title": "4 Hats of Leadership",
-   "category": "Essentials",
+   "category": "Manager Essentials",
    "program": "Managers",
    "type": "Technique",
    "created_by": "Amanda Bennett",
@@ -765,7 +765,7 @@
   {
    "id": "ES-15",
    "title": "Training & Coaching",
-   "category": "Essentials",
+   "category": "Manager Essentials",
    "program": "Managers",
    "type": "Technique",
    "created_by": "Amanda Bennett",
@@ -824,7 +824,7 @@
   {
    "id": "ES-16",
    "title": "Supervising and Motivating",
-   "category": "Essentials",
+   "category": "Manager Essentials",
    "program": "Managers",
    "type": "Attitude",
    "created_by": "Amanda Bennett",
@@ -870,7 +870,7 @@
   {
    "id": "ES-17",
    "title": "Sales Process",
-   "category": "Essentials",
+   "category": "Manager Essentials",
    "program": "Managers",
    "type": "Technique",
    "created_by": "Amanda Bennett",
@@ -926,7 +926,7 @@
   {
    "id": "ES-18",
    "title": "Deflating Pipelines",
-   "category": "Essentials",
+   "category": "Manager Essentials",
    "program": "Managers",
    "type": "Behavior",
    "created_by": "Amanda Bennett",
@@ -974,7 +974,7 @@
   {
    "id": "ES-19",
    "title": "Metrics That Matter",
-   "category": "Essentials",
+   "category": "Manager Essentials",
    "program": "Managers",
    "type": "Behavior",
    "created_by": "Amanda Bennett",
